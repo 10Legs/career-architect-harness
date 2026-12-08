@@ -8,7 +8,7 @@ allowed-tools: Read, Glob
 
 ## What is ATS and Why It Matters
 
-Applicant Tracking Systems are software used by 98%+ of Fortune 500 companies and most mid-size companies to filter resumes before a human sees them. A resume that fails ATS parsing is rejected automatically, regardless of qualifications.
+Applicant Tracking Systems are software that most large and mid-size companies use to filter resumes before a human sees them. A resume that fails ATS parsing is rejected automatically, regardless of qualifications.
 
 ## ATS Anti-Patterns (Immediate Disqualifiers)
 

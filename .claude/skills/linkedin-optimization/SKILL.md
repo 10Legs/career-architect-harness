@@ -8,7 +8,7 @@ allowed-tools: Read, Glob
 
 ## Why LinkedIn Matters
 
-LinkedIn is used by 87% of recruiters as their primary candidate sourcing tool. A weak LinkedIn profile means being invisible to the market. Optimization has two goals:
+Many recruiters use LinkedIn as their main way to find candidates. A weak LinkedIn profile means being invisible to the market. Optimization has two goals:
 1. **Discoverability**: Rank in recruiter searches for your target keywords
 2. **Impression**: Convert a profile view into a conversation
 
