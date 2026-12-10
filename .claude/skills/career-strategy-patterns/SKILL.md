@@ -19,7 +19,7 @@ allowed-tools: Read, Glob
 
 ## The 70/30 Networking Rule
 
-70% of jobs are filled through networking. Yet most job seekers spend 90% of their time applying online. Reverse this:
+Many jobs are filled through networking. Yet many job seekers spend most of their time applying online. Reverse this:
 - 50% of time on networking activities
 - 30% on targeted direct applications
 - 20% on job board monitoring / recruiter relationships
